@@ -1,6 +1,6 @@
 <img src="assets/hero.svg" width="100%" alt="Sev Geraskin. Global distributed network for AI compute. A dark world map of PolarGrid's sites as shown on polargrid.ai in October 2026: eight live sites in North America (Seattle, San Jose, Los Angeles, Dallas, Miami, Ashburn, New York and Montreal) glow pink, thirty-five planned sites around the world are dashed rings, and requests from North American cities fly to the nearest live site.">
 
-**Co-founder and VP Engineering, [PolarGrid](https://polargrid.ai)** · **President, [Economy of Wisdom Foundation](https://economyofwisdom.org)** · Vancouver, BC
+**Co-founder and VP Engineering, [PolarGrid](https://polargrid.ai)** · **President, [Economy of Wisdom Foundation](https://economyofwisdom.org)** · **Builder, [CommunityTokens.org](https://communitytokens.org)** · Vancouver, BC
 
 Real-time AI inference at the edge. Distributed systems that scale. Frameworks that ask whether technology serves people.
 
@@ -31,6 +31,27 @@ One endpoint, global inference delivery. Each request is served from the site ne
 - **Routing.** The SDK probes candidate nodes, caches the result for five minutes, and falls back to the next-best node when a request fails. [Building a regionally-aware model router](https://www.polargrid.ai/blog/building-a-regionally-aware-model-router)
 - **Voice on one node.** Speech-to-text, the language model and text-to-speech run on the same physical GPU node, so the step between stages is a memory copy. [Anatomy of a sub-400ms STT→LLM→TTS pipeline](https://www.polargrid.ai/blog/anatomy-of-a-sub-400ms-stt-llm-tts-pipeline)
 - **Observability.** Per-request telemetry at every gateway, synthetic benchmarks, and model cards built from dated benchmark files. [Our inference observability stack](https://www.polargrid.ai/blog/our-inference-observability-stack)
+
+</details>
+
+## CommunityTokens.org: public AI powered by community computers
+
+Open-source distributed compute network where people share spare local GPUs and Apple Silicon through a single outbound WebSocket agent (`ct-agent`, zero listening ports). One OpenAI-compatible and MCP gateway relays chat, audio transcription, image generation, and speech across volunteer nodes, with a public usage ledger that records counts and timings and stores no prompt or answer text.
+
+<a href="https://communitytokens.org"><img src="assets/communitytokens_roxbury.gif" width="100%" alt="CT // WAN Party 1997: The WAN Guys. Pixel-art Night at the Roxbury parody featuring three characters in purple, pink and teal suits bobbing in a car, captioned: What is compute? Three guys. One GPU. Zero club etiquette. Cloud, don't bill me! For the people. For the WAN. communitytokens.org, Join the WAN Party."></a>
+
+<sub>[communitytokens.org](https://communitytokens.org) · [Source code (AGPL-3.0)](https://github.com/economyofwisdom/communitytokens.org) · [Full video with audio (MP4)](assets/communitytokens_roxbury.mp4)</sub>
+
+<details>
+<summary><b>How CommunityTokens.org works</b></summary>
+<br>
+
+| Component | What it does |
+|---|---|
+| `ct-gateway` | Unified OpenAI-compatible (`/v1/*`) and MCP (`/mcp`) relay with per-box routing, peer vouching, and a public usage ledger. |
+| `ct-agent` | Lightweight Go agent that dials out to the gateway and forwards only to loopback engines (`127.0.0.1`), with zero inbound ports and tool calls off by default. |
+| Modalities | Chat LLMs, Whisper transcription, image generation, text-to-speech, and browser-tab WebGPU nodes (`BrowserNode.exe`). |
+| Public workloads | Community showcases including `CivicBrief` (Vancouver council voting ledgers), `CommunityChronicles.exe`, and `ResilienceKit.exe` (cross-box peer-verified emergency preparedness guides). |
 
 </details>
 
@@ -91,7 +112,7 @@ BCIT · AI Alignment · AWS Solutions Architect · AWS Security · Generative AI
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/past5) · [PolarGrid](https://polargrid.ai) · [Economy of Wisdom](https://economyofwisdom.org) · [Past 5 Solutions](https://past5.com)
+[LinkedIn](https://linkedin.com/in/past5) · [PolarGrid](https://polargrid.ai) · [CommunityTokens.org](https://communitytokens.org) · [Economy of Wisdom](https://economyofwisdom.org) · [Past 5 Solutions](https://past5.com)
 
 *The real measure of any system is whether it transforms deprivation into fulfillment for the people and communities it serves.*
 
