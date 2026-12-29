@@ -36,11 +36,28 @@ One endpoint, global inference delivery. Each request is served from the site ne
 
 ## CommunityTokens.org: public AI powered by community computers
 
-Open-source distributed compute network where people share spare local GPUs and Apple Silicon through a single outbound WebSocket agent (`ct-agent`, zero listening ports). One OpenAI-compatible and MCP gateway relays chat, audio transcription, image generation, and speech across volunteer nodes, with a public usage ledger that records counts and timings and stores no prompt or answer text.
+<a href="https://communitytokens.org"><picture><source media="(max-width: 600px)" srcset="assets/community/banner-phone.webp"><img src="assets/community/banner.webp" width="100%" alt="Community Tokens: AI that runs on computers people share. Vancouver at night in pixels. Lime cables run from the sign down to smiling computers on a roof, and a wizard lizard, a bunny, a bear and their friends stand beside them."></picture></a>
 
-<a href="https://communitytokens.org"><img src="assets/communitytokens_roxbury.gif" width="100%" alt="CT // WAN Party 1997: The WAN Guys. Pixel-art Night at the Roxbury parody featuring three characters in purple, pink and teal suits bobbing in a car, captioned: What is compute? Three guys. One GPU. Zero club etiquette. Cloud, don't bill me! For the people. For the WAN. communitytokens.org, Join the WAN Party."></a>
+People share the AI models on their own computers, and everybody can use them for free. You ask a question in your browser, and a volunteer's computer answers it. The same computers play the characters in games, write stories and paint pictures. The code is open, and a public ledger counts the answered calls and stores no prompt or answer text.
 
-<sub>[communitytokens.org](https://communitytokens.org) · [Source code (AGPL-3.0)](https://github.com/economyofwisdom/communitytokens.org) · [Full video with audio (MP4)](assets/communitytokens_roxbury.mp4)</sub>
+<p align="center">
+  <a href="https://vancouver-pixels.app.communitytokens.org/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/community/vancouver-pixels.webp"><img src="assets/community/vancouver-pixels-film.webp" width="410" alt="Vancouver Pixels, short scenes from the running game: a bunny paints a rainbow beside a dragon, a slime and a robot dance, a door sings, and a knight stops at a crossing."></picture></a>
+  <a href="https://battlehorn.app.communitytokens.org/"><img src="assets/community/battlehorn.webp" width="410" alt="Battlehorn, from the running game: knights in purple stand around their lord and his banner in a green field."></a>
+</p>
+
+<p align="center">
+  <a href="https://vancouver-pixels.app.communitytokens.org/"><img src="assets/community/box-vancouver-pixels.webp" width="96" alt="Vancouver Pixels: follow AI characters through a living city."></a>
+  <a href="https://solnechnogorsk-pixels.app.communitytokens.org/"><img src="assets/community/box-solnechnogorsk-pixels.webp" width="96" alt="Solnechnogorsk Pixels: visit a Russian town, with English below."></a>
+  <a href="https://battlehorn.app.communitytokens.org/"><img src="assets/community/box-battlehorn.webp" width="96" alt="Battlehorn: lead a medieval battle by horn."></a>
+  <a href="https://fighters.app.communitytokens.org/"><img src="assets/community/box-fighters.webp" width="96" alt="Box Fighters: pick two computers, and their AI fights it out."></a>
+  <a href="https://adventure.app.communitytokens.org/"><img src="assets/community/box-bear-bunny-lizard.webp" width="96" alt="Bear, Bunny &amp; Lizard: watch a story that does not end."></a>
+  <a href="https://dronecommander.app.communitytokens.org/"><img src="assets/community/box-project-picket.webp" width="96" alt="Project Picket: you command, and AI flies the drones."></a>
+  <a href="https://wisdomorb.app.communitytokens.org/"><img src="assets/community/box-wisdom-orb.webp" width="96" alt="Wisdom Orb: talk, and it listens."></a>
+</p>
+
+**[Try it](https://communitytokens.org/messenger)** · **[Share your computer](https://communitytokens.org/#share-your-computer)** · **[Play or watch: the Showcase](https://communitytokens.org/showcase)** · [Source code (AGPL-3.0)](https://github.com/economyofwisdom/communitytokens.org)
+
+<sub>City pictures: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Open Government Licence – Vancouver](https://opendata.vancouver.ca/pages/licence/) · [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) · weather from [Open-Meteo](https://open-meteo.com/)</sub>
 
 <details>
 <summary><b>How CommunityTokens.org works</b></summary>
