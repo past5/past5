@@ -36,7 +36,7 @@ One endpoint, global inference delivery. Each request is served from the site ne
 
 ## CommunityTokens.org: public AI powered by community computers
 
-<a href="https://communitytokens.org"><picture><source media="(max-width: 600px)" srcset="assets/community/banner-phone.webp"><img src="assets/community/banner.webp" width="100%" alt="Community Tokens: AI that runs on computers people share. Vancouver at night in pixels. Lime cables run from the sign down to three smiling computers on a roof, and the characters of the city stand beside them."></picture></a>
+<a href="https://communitytokens.org"><picture><source media="(max-width: 600px)" srcset="assets/community/banner-phone.webp"><img src="assets/community/banner.webp" width="100%" alt="Community Tokens: AI that runs on computers people share. Vancouver at night in pixels. Lime cables run from the sign down to smiling computers on a roof, and a wizard lizard, a bunny, a bear and their friends stand beside them."></picture></a>
 
 People share the AI models on their own computers, and everybody can use them for free. You ask a question in your browser, and a volunteer's computer answers it. The same computers play the characters in games, write stories and paint pictures. The code is open, and a public ledger counts the answered calls and stores no prompt or answer text.
 
